@@ -34,6 +34,11 @@ body {
   font-size: 14px;
   line-height: 1.5;
   padding: 20px;
+  /* Keep content clear of the notch / home indicator when installed standalone */
+  padding-top: calc(20px + env(safe-area-inset-top));
+  padding-bottom: calc(20px + env(safe-area-inset-bottom));
+  padding-left: calc(20px + env(safe-area-inset-left));
+  padding-right: calc(20px + env(safe-area-inset-right));
   min-height: 100vh;
 }
 
@@ -545,6 +550,10 @@ footer {
 
   body {
     padding: 12px;
+    padding-top: calc(12px + env(safe-area-inset-top));
+    padding-bottom: calc(12px + env(safe-area-inset-bottom));
+    padding-left: calc(12px + env(safe-area-inset-left));
+    padding-right: calc(12px + env(safe-area-inset-right));
   }
 
   header h1 {
